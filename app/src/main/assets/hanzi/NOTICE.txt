@@ -1,0 +1,13 @@
+Hanzi Writer Data 2.0.1
+https://github.com/chanind/hanzi-writer-data
+https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz
+Derived from Make Me a Hanzi and Arphic fonts.
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+Distributed under the unmodified ARPHICPL.TXT included in this folder.
+
+2026-10-18 packaging: JSON contents are unmodified. Character filenames have
+been renamed to lowercase Unicode hexadecimal codepoints (e.g. 4e66.json)
+to avoid ZIP/AssetManager Unicode filename differences across runtimes.
+All 9574 character data files are bundled as readable JSON; they may be
+extracted from the APK and redistributed under the accompanying license.
+The independent app code is not derived from these font data.
